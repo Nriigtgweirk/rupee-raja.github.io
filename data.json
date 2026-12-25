@@ -69,7 +69,7 @@
     "symbol": "LT",
     "name": "LARSEN & TOUBRO LTD.",
     "industry": "Engineering & Construction",
-    "marketCapCr": 580624.42,
+    "marketCapCr": 580636.59,
     "category": "Large Cap",
     "price": 4220.0,
     "return_12m": 5.12,
@@ -1675,7 +1675,7 @@
     "symbol": "DABUR",
     "name": "DABUR INDIA LTD",
     "industry": "Household & Personal Products",
-    "marketCapCr": 67467.69,
+    "marketCapCr": 67480.76,
     "category": "Mid Cap",
     "price": 380.3,
     "return_12m": -20.74,
@@ -2612,10 +2612,10 @@
     "industry": "N/A",
     "marketCapCr": 35064.49,
     "category": "Mid Cap",
-    "price": 427.95,
-    "return_12m": 7.02,
-    "volatility": 16.16,
-    "momentum_score": 0.2515
+    "price": 426.69,
+    "return_12m": 6.71,
+    "volatility": 16.13,
+    "momentum_score": 0.355
   },
   {
     "symbol": "SHYAMMETL",
@@ -3547,10 +3547,10 @@
     "industry": "N/A",
     "marketCapCr": 21866.53,
     "category": "Small Cap",
-    "price": 316.72,
-    "return_12m": 1.66,
-    "volatility": 14.64,
-    "momentum_score": 0.1761
+    "price": 317.48,
+    "return_12m": 1.9,
+    "volatility": 14.62,
+    "momentum_score": 0.1626
   },
   {
     "symbol": "AFFLE",
